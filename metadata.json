@@ -1,0 +1,5 @@
+{
+  "name": "Skemaker",
+  "description": "A versatile visual editor for creating schemas, posts, and presentations. Features include drag-and-drop image placement, resizing, rotation, cropping, alignment guides, and PNG export.",
+  "requestFramePermissions": []
+}
